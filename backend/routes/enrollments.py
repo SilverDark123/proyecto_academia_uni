@@ -3,7 +3,7 @@ from models.enrollment import EnrollmentCreate, EnrollmentStatusUpdate
 from middleware.auth import get_current_user, require_role
 from config.database import get_db
 import asyncpg
-import controllers.enrollmentController as enrollmentController
+import services.enrollmentController as enrollmentController
 
 router = APIRouter(prefix="/enrollments", tags=["enrollments"])
 

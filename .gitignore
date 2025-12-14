@@ -18,3 +18,9 @@ Paginas de Prueba/
 # OS
 .DS_Store
 Thumbs.db
+
+# Python
+.venv
+
+# Pruebas
+pruebas/

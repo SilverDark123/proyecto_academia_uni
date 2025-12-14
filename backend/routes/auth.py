@@ -3,7 +3,7 @@ from models.student import StudentCreate
 from models.user import UserLogin
 from config.database import get_db
 import asyncpg
-import controllers.authController as authController
+import services.authController as authController
 
 router = APIRouter(prefix="/auth", tags=["auth"])
 

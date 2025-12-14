@@ -3,7 +3,7 @@ from models.enrollment import PackageCreate, PackageUpdate, PackageOfferingCreat
 from middleware.auth import require_role
 from config.database import get_db
 import asyncpg
-import controllers.packageController as packageController
+import services.packageController as packageController
 
 router = APIRouter(prefix="/packages", tags=["packages"])
 

@@ -3,7 +3,7 @@ from models.cycle import CycleCreate, CycleUpdate
 from middleware.auth import require_role
 from config.database import get_db
 import asyncpg
-import controllers.cycleController as cycleController
+import services.cycleController as cycleController
 
 router = APIRouter(prefix="/cycles", tags=["cycles"])
 

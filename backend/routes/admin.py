@@ -2,7 +2,7 @@ from fastapi import APIRouter, Depends
 from middleware.auth import require_role
 from config.database import get_db
 import asyncpg
-import controllers.adminController as adminController
+import services.adminController as adminController
 
 router = APIRouter(prefix="/admin", tags=["admin"])
 

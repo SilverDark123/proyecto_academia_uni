@@ -3,7 +3,7 @@ from models.teacher import TeacherCreate, TeacherUpdate, AttendanceCreate
 from middleware.auth import require_role, get_current_user
 from config.database import get_db
 import asyncpg
-import controllers.teacherController as teacherController
+import services.teacherController as teacherController
 
 router = APIRouter(prefix="/teachers", tags=["teachers"])
 

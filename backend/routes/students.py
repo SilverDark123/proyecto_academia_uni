@@ -3,7 +3,7 @@ from models.student import StudentCreate, StudentUpdate
 from middleware.auth import require_role
 from config.database import get_db
 import asyncpg
-import controllers.studentController as studentController
+import services.studentController as studentController
 
 router = APIRouter(prefix="/students", tags=["students"])
 

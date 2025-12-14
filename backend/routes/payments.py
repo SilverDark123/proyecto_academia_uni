@@ -2,7 +2,7 @@ from fastapi import APIRouter, Depends, HTTPException, status, UploadFile, File,
 from middleware.auth import require_role, get_current_user
 from config.database import get_db
 import asyncpg
-import controllers.paymentController as paymentController
+import services.paymentController as paymentController
 
 router = APIRouter(prefix="/payments", tags=["payments"])
 

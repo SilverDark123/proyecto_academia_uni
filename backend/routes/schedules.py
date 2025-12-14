@@ -3,7 +3,7 @@ from models.course import ScheduleCreate, ScheduleUpdate
 from middleware.auth import require_role
 from config.database import get_db
 import asyncpg
-import controllers.scheduleController as scheduleController
+import services.scheduleController as scheduleController
 
 router = APIRouter(prefix="/schedules", tags=["schedules"])
 

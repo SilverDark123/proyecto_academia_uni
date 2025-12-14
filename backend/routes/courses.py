@@ -3,7 +3,7 @@ from models.course import CourseCreate, CourseUpdate, CourseOfferingCreate, Cour
 from middleware.auth import require_role
 from config.database import get_db
 import asyncpg
-import controllers.courseController as courseController
+import services.courseController as courseController
 
 router = APIRouter(prefix="/courses", tags=["courses"])
 
