@@ -4,3 +4,8 @@ node_modules/
 uploads/
 __pycache__
 .venv/
+
+# WhatsApp Selenium
+whatsapp_profile/
+screenshots/
+*.png

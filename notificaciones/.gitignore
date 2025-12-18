@@ -1,0 +1,9 @@
+# Archivos generados por el sistema de notificaciones
+whatsapp_profile/
+screenshots/
+*.png
+
+# Python
+__pycache__/
+*.pyc
+.venv/

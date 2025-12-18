@@ -17,6 +17,7 @@ services:
     volumes:
       - ./backend:/app
       - uploads_data:/app/uploads
+      - ./screenshots:/app/screenshots  # Mapear screenshots al host
     restart: unless-stopped
 
   frontend:
@@ -34,6 +35,22 @@ services:
     depends_on:
       - backend
     restart: unless-stopped
+
+  selenium:
+    image: selenium/standalone-chrome:latest
+    container_name: academia_selenium
+    ports:
+      - "4444:4444"
+      - "7900:7900"  # VNC para debugging visual (opcional)
+    volumes:
+      - ./whatsapp_profile:/home/seluser/.config/google-chrome
+      - ./screenshots:/screenshots
+      - /dev/shm:/dev/shm
+    environment:
+      - SE_NODE_MAX_SESSIONS=1
+      - SE_NODE_SESSION_TIMEOUT=300
+    restart: unless-stopped
+    shm_size: 2gb
 
 volumes:
   uploads_data:
